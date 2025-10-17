@@ -11,7 +11,7 @@ A simple RESTful API that returns profile information along with a random cat fa
 - Content-Type set to application/json
 
 ## Live Demo
-
+https://hng-stage-zero-backend-production-1abf.up.railway.app/me
 
 
 ## Getting Started
